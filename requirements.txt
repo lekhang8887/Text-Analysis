@@ -1,0 +1,7 @@
+
+numpy
+chardet
+python-docx
+pypdf
+PyQt5
+matplotlib

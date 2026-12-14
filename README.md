@@ -90,7 +90,7 @@ Trong đó:
 ### Bước 1: Clone repository
 
 ```bash
-git clone https://github.com/USERNAME/Text-Analyzer.git
+git clone https://github.com/USERNAME/Text-Analysis.git
 ```
 
 Thay `USERNAME` bằng tên tài khoản GitHub của bạn.
@@ -98,7 +98,7 @@ Thay `USERNAME` bằng tên tài khoản GitHub của bạn.
 ### Bước 2: Di chuyển vào thư mục dự án
 
 ```bash
-cd Text-Analyzer
+cd Text-Analysis
 ```
 
 ### Bước 3: Cài đặt thư viện
@@ -110,18 +110,20 @@ pip install -r requirements.txt
 ### Bước 4: Khởi chạy chương trình
 
 ```bash
-python final.py
+python phan_tich_van_ban.py
 ```
 
-**Lưu ý:** Tệp `linking_verb.txt` cần được đặt cùng thư mục với `final.py` để sử dụng đầy đủ chức năng lọc từ nối.
+**Lưu ý:** Tệp `linking_verb.txt` cần được đặt cùng thư mục với `phan_tich_van_ban.py` để sử dụng đầy đủ chức năng lọc từ nối.
 
 
 ## 6. Tác giả
 
-**Trịnh Minh Đạt**
-**Trịnh Tuấn Kiệt**
-**Nguyễn Vũ Thiên Triều**
-**Ngô Đại Nguyên**
+**Trịnh Minh Đạt**, 
+**Trịnh Tuấn Kiệt**, 
+**Nguyễn Vũ Thiên Triều**, 
+**Ngô Đại Nguyên**, 
+**Lê Vĩnh Khang**. 
+Dự án được thực hiện trong quá trình học tập và nghiên cứu lập trình Python tại *Học viện Công nghệ Bưu chính Viễn Thông - Phân hiệu TPHCM*
 **Lê Vĩnh Khang**
 Dự án được thực hiện trong quá trình học tập và nghiên cứu lập trình Python tại *Học viện Công nghệ Bưu chính Viễn Thông - Phân hiệu TPHCM*
 **Lê Vĩnh Khang**

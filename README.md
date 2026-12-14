@@ -123,9 +123,5 @@ python phan_tich_van_ban.py
 **Nguyễn Vũ Thiên Triều**, 
 **Ngô Đại Nguyên**, 
 **Lê Vĩnh Khang**. 
-Dự án được thực hiện trong quá trình học tập và nghiên cứu lập trình Python tại *Học viện Công nghệ Bưu chính Viễn Thông - Phân hiệu TPHCM*
-**Lê Vĩnh Khang**
-Dự án được thực hiện trong quá trình học tập và nghiên cứu lập trình Python tại *Học viện Công nghệ Bưu chính Viễn Thông - Phân hiệu TPHCM*
-**Lê Vĩnh Khang**
 
 Dự án được thực hiện trong quá trình học tập và nghiên cứu lập trình Python tại Học viện Công nghệ Bưu chính Viễn Thông - Phân hiệu TPHCM
